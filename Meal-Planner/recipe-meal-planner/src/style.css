@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9f6;
+  color: #333;
+}
+
+button, input, select {
+  font-family: inherit;
+}
+
+h2 {
+  margin-top: 30px;
+  color: #244b38;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .search-section {
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 27px;
+  }
+}
